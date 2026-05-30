@@ -1,0 +1,24 @@
+name = input("Enter your name")
+age = int(input("Enter your age"))
+sugar_level = float(input("Enter your sugar_level(mg/dl): "))
+print("name:", name)
+print("age:", age)
+print("sugar_level:", sugar_level)
+
+#Check the sugar level of partient
+if sugar_level < 70:
+    print("Your sugar level is too low")
+    print("Eat food with moderate sugar like juice: ")
+elif sugar_level >=70 and  sugar_level<= 140:
+    print("Your sugar level is moderate or normal")
+elif sugar_level > 140 and sugar_level <=199:
+    print("You have posibility to get diabete") 
+    print("Reduce eat food with alot of sugar")
+    print("Do physical exercise") 
+    print("Drink alot of water") 
+else:
+    print("Your sugar_level is too high")
+    print("See the doctor") 
+    print("Use dose taken from the doctor") 
+    print("Avoid eat foods with alot of sugar") 
+    print("Do physical exercise every day")      
